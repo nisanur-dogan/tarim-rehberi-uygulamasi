@@ -12,3 +12,6 @@ Bu proje, Çiftçilerin günlük tarımsal süreçlerini optimize etmek, şehir 
 - Framework: Express.js 
 - Veritabanı: SQLite (İlişkisel Veritabanı Mimarisi)
 - Proje Araçları: CORS Entegrasyonu 
+
+## Katkıda Bulunanlar (Contributors)
+* **Nisa Nur Doğan** - *Geliştirici* - [nisanur-dogan](https://github.com/nisanur-dogan)
